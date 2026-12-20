@@ -12,12 +12,12 @@ const SECTORS = [
 const ROOMS_PER_SECTOR = 4; // then a boss room
 
 const ENEMIES = {
-  scrapper: { name: 'Scrapper', hp: 45, speed: 125, r: 12, dmg: 12, color: '#ff7a3d', shape: 'tri', ai: 'melee', cost: 1, glim: 3 },
-  gunner:   { name: 'Gunner', hp: 38, speed: 95, r: 12, dmg: 10, color: '#ffb43d', shape: 'square', ai: 'ranged', cost: 2, glim: 4, fireCd: 1.6, projSpeed: 330 },
-  lurcher:  { name: 'Lurcher', hp: 34, speed: 140, r: 11, dmg: 18, color: '#ff4d6d', shape: 'diamond', ai: 'charger', cost: 2, glim: 4 },
-  burster:  { name: 'Burster', hp: 22, speed: 175, r: 10, dmg: 28, color: '#7dff6a', shape: 'circle', ai: 'burster', cost: 1.5, glim: 3 },
-  brute:    { name: 'Brute', hp: 240, speed: 70, r: 22, dmg: 26, color: '#ff5a2a', shape: 'hex', ai: 'brute', cost: 5, glim: 12 },
-  warden:   { name: 'The Warden', hp: 1700, speed: 85, r: 36, dmg: 20, color: '#ff8a2a', shape: 'hex', ai: 'boss', cost: 0, glim: 120, boss: true },
+  scrapper: { name: 'Scav Raider', hp: 45, speed: 125, r: 12, dmg: 12, color: '#ff7a3d', shape: 'tri', ai: 'melee', cost: 1, glim: 3 },
+  gunner:   { name: 'Scav Gunner', hp: 38, speed: 95, r: 12, dmg: 10, color: '#ffb43d', shape: 'square', ai: 'ranged', cost: 2, glim: 4, fireCd: 1.6, projSpeed: 330 },
+  lurcher:  { name: 'Husk', hp: 34, speed: 140, r: 11, dmg: 18, color: '#ff4d6d', shape: 'diamond', ai: 'charger', cost: 2, glim: 4 },
+  burster:  { name: 'Spark Mite', hp: 22, speed: 175, r: 10, dmg: 28, color: '#7dff6a', shape: 'circle', ai: 'burster', cost: 1.5, glim: 3 },
+  brute:    { name: 'Ironhide', hp: 240, speed: 70, r: 22, dmg: 26, color: '#ff5a2a', shape: 'hex', ai: 'brute', cost: 5, glim: 12 },
+  warden:   { name: 'Ironhide Warlord', hp: 1700, speed: 85, r: 36, dmg: 20, color: '#ff8a2a', shape: 'hex', ai: 'boss', cost: 0, glim: 120, boss: true },
   hollow:   { name: 'The Hollow King', hp: 3400, speed: 95, r: 42, dmg: 24, color: '#ff2a6a', shape: 'star', ai: 'boss', cost: 0, glim: 250, boss: true },
 };
 // which enemies can show up in each sector
