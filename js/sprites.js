@@ -30,7 +30,7 @@ const IRONHIDE = [
 ];
 
 const SPRITE_DEFS = {
-  warlock: { rows: [
+  arcanist: { rows: [
     '.....kkkkkk.....',
     '....kPPPPPPk....',
     '...kPppppppPk...',
@@ -157,6 +157,48 @@ function buildSprite(def, white) {
   return c;
 }
 
+SPRITE_DEFS.stalker = { rows: [
+  '......kkkk......',
+  '....kkPPPPkk....',
+  '...kPppppppPk...',
+  '..kPpkkkkkkpk...',
+  '..kppkvvvvkpk...',
+  '..kppkkkkkkpk...',
+  '...kPPPPPPPPkk..',
+  '..kPPPPPPPPPPPk.',
+  '..kGkGGGGGGkPk..',
+  '.kmkGGGmmGGGkk..',
+  '.kmkGGGGGGGGkmk.',
+  '.kkkGGGkkGGGkkk.',
+  '...kGGk..kGGk...',
+  '...kGGk..kGGk...',
+  '...kMMk..kMMk...',
+  '...kkkk..kkkk...',
+] };
+SPRITE_DEFS.bulwark = { rows: [
+  '....kkkkkkkk....',
+  '...kmmmmmmmmk...',
+  '..kmMmmmmmmMmk..',
+  '..kmkkkkkkkkmk..',
+  '..kmkvvvvvvkmk..',
+  '..kmkkkkkkkkmk..',
+  'kkkkmmmmmmmmkkkk',
+  'kPPPkppppppkPPPk',
+  'kPppkpPPPPpkppPk',
+  'kkkkkpppppppkkkk',
+  '.kmmkpvvvvpkmmk.',
+  '.kmmkppppppkmmk.',
+  '..kkkpkkkkpkkk..',
+  '...kMMk..kMMk...',
+  '..kMMMk..kMMMk..',
+  '..kkkkk..kkkkk..',
+] };
+// class sprites tinted per element
+for (const cls of ['stalker', 'arcanist', 'bulwark']) {
+  for (const el of ['flare', 'storm', 'void']) {
+    SPRITE_DEFS[cls + '_' + el] = { rows: SPRITE_DEFS[cls].rows, pal: ELEMENTS[el].pal };
+  }
+}
 const SPR = {};
 for (const k in SPRITE_DEFS) SPR[k] = { n: buildSprite(SPRITE_DEFS[k], false), w: buildSprite(SPRITE_DEFS[k], true) };
 

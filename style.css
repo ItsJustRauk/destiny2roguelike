@@ -63,3 +63,11 @@ button:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #000; }
 .codex { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; margin: 18px 0 4px; font-size: 17px; color: #b9b0dd; }
 .controls { font-size: 18px; }
 .sub, .stats, .build { font-size: 20px; }
+
+.class.pickable { cursor: pointer; }
+.class.pickable:hover { border-color: #8a6fd0; }
+.elbtn { background: #1b1530; border: 3px solid var(--ec); color: var(--ec); }
+.elbtn.on { background: var(--ec); color: #1a1024; }
+.kit { max-width: 720px; margin: 6px auto 16px; padding: 12px 16px; border: 3px solid var(--ec); background: #120e22; box-shadow: 6px 6px 0 #000; font-size: 20px; }
+.kit b { color: var(--ec); font-family: "Press Start 2P", monospace; font-size: 12px; }
+.kit small { font-size: 17px; color: #b9b0dd; }
